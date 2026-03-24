@@ -1,0 +1,29 @@
+
+.hero-mask {
+  width: 864px;
+  height: 900px;
+
+  position: absolute;
+  left: 0;
+  top: 50px;
+
+  pointer-events: none;
+}
+.mask-img{
+  width: 800 px;
+  justify-content: stretch;
+}
+
+.hero-mask-gradient {
+  position: absolute;
+  inset: 0;
+  background-image: url(/Images/Mask_Group.png);
+
+  background: linear-gradient(
+  90deg,
+  #5e4a10 0%,
+  #5e4a10 50%,
+  rgba(255, 255, 255, 0.15) 80%,
+  rgba(255, 255, 255, 0) 100%
+);
+}

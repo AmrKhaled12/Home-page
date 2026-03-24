@@ -1,0 +1,239 @@
+/* ─────────────────────────────────────────────
+   Footer — renamed selectors, unchanged values
+   ───────────────────────────────────────────── */
+
+/* Outer border bar */
+.footer-bar {
+  width: 100%;
+  min-width: 1000px;
+  background: #1C3036;
+  padding-top: 1px;
+  border-top: 1px var(--color-black-solid, black) solid;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  display: inline-flex;
+}
+
+/* Inner row */
+.footer-inner {
+  width: 100%;
+  height: 115px;
+  position: relative;
+  background: rgba(255, 255, 255, 0);
+  overflow: hidden;
+}
+
+/* ── Offers block ── */
+.footer-offers {
+  width: 390px;
+  height: 115.41px;
+  left: 385.08px;
+  top: -4.76px;
+  position: absolute;
+}
+
+.footer-offers__label {
+  width: 180.01px;
+  height: 16px;
+  left: 60px;
+  top: 21px;
+  position: absolute;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.footer-offers__label-text {
+  color: var(--color-grey-72, #B7B7B7);
+  font-size: 14px;
+  font-family: Changa;
+  font-weight: 500;
+  line-height: 15.40px;
+  word-wrap: break-word;
+}
+
+.footer-offers__paypal-logo {
+  width: 48px;
+  height: 59px;
+  left: 81px;
+  top: 50px;
+  position: absolute;
+  overflow: hidden;
+}
+.footer-offers__paypal-icon {
+  width: 29.12px;
+  height: 35.41px;
+  left: 11.73px;
+  top: 11.80px;
+  position: absolute;
+}
+
+.footer-offers__vodafone-logo {
+  width: 90px;
+  height: 65.02px;
+  left: 136px;
+  top: 50px;
+  position: absolute;
+}
+
+/* ── Social block ── */
+.footer-social {
+  width: 390px;
+  height: 89.69px;
+  left: 708.08px;
+  top: 4.24px;
+  position: absolute;
+}
+
+.footer-social__label {
+  width: 70.97px;
+  height: 19px;
+  left: 257px;
+  top: 21px;
+  position: absolute;
+  text-align: right;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.footer-social__label-text {
+  color: var(--color-grey-72, #B7B7B7);
+  font-size: 17px;
+  font-family: Changa;
+  font-weight: 500;
+  line-height: 18.70px;
+  word-wrap: break-word;
+}
+
+/* Social button — Twitter */
+.footer-social__btn--twitter {
+  width: 36px;
+  height: 36px;
+  left: 244.08px;
+  top: 48.69px;
+  position: absolute;
+  background: #1C0809;
+  border-radius: 18px;
+}
+.footer-social__btn-shadow {
+  width: 36px;
+  height: 36px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: -7px -2px 15px -3px #292633;
+  border-radius: 18px;
+}
+.footer-social__btn-icon--twitter {
+  width: 18.31px;
+  height: 18px;
+  left: 9px;
+  top: 9px;
+  position: absolute;
+  text-align: right;
+  justify-content: center;
+}
+
+/* Social button — Facebook */
+.footer-social__btn--facebook {
+  width: 37.75px;
+  height: 36px;
+  left: 289.97px;
+  top: 48.69px;
+  position: absolute;
+  background: #1C0809;
+  border-radius: 18.44px;
+}
+.footer-social__btn-shadow--facebook {
+  width: 37.75px;
+  height: 36px;
+  border-radius: 18.44px;
+}
+.footer-social__btn-icon--facebook {
+  width: 16.13px;
+  height: 18px;
+  left: 11px;
+  top: 9px;
+  position: absolute;
+  text-align: right;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Social button — YouTube */
+.footer-social__btn--youtube {
+  width: 38.25px;
+  height: 36px;
+  left: 337.61px;
+  top: 48.69px;
+  position: absolute;
+  background: #1C0809;
+  border-radius: 18.56px;
+}
+.footer-social__btn-shadow--youtube {
+  width: 38.25px;
+  height: 36px;
+  border-radius: 18.56px;
+}
+.footer-social__btn-icon--youtube {
+  width: 20.57px;
+  height: 18px;
+  left: 9px;
+  top: 9px;
+  position: absolute;
+  text-align: right;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Copyright block ── */
+.footer-copyright {
+  width: 390px;
+  height: 62px;
+  left: 1296.08px;
+  top: 9.24px;
+  position: absolute;
+}
+
+.footer-copyright__label {
+  width: 150.91px;
+  height: 16px;
+  left: 123px;
+  top: 21px;
+  position: absolute;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.footer-copyright__label-text {
+  color: var(--color-grey-72, #B7B7B7);
+  font-size: 14px;
+  font-family: Changa;
+  font-weight: 500;
+  line-height: 15.40px;
+  word-wrap: break-word;
+}
+
+.footer-copyright__brand {
+  width: 68.44px;
+  height: 17.14px;
+  left: 164.22px;
+  top: 47.39px;
+  position: absolute;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.footer-copyright__brand-text {
+  color: #F6DD75;
+  font-size: 12px;
+  font-family: Changa;
+  font-weight: 400;
+  line-height: 17.14px;
+  word-wrap: break-word;
+}
